@@ -18,12 +18,34 @@ tessellate              time:   [141.95 ms 144.58 ms 147.61 ms]
                         Performance has improved.
 ```
 
+### 0.17 Disabled intersection handling
+```
+tessellate              time:   [85.958 ms 87.224 ms 88.544 ms]                       
+                        change: [+5.6628% +7.2165% +9.1133%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+```
+
+### 0.16 Disabled intersection handling
+```
+tessellate              time:   [112.95 ms 126.27 ms 142.38 ms]                       
+                        change: [+29.593% +44.761% +66.481%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+Found 12 outliers among 100 measurements (12.00%)
+  4 (4.00%) high mild
+  8 (8.00%) high severe
+```
+
 - - -
 
 Improving performance:
 
-* Around 2x improvement from disabling intersection checking, which should work for our use-case
+* Around 2x improvement over 0.17 from disabling intersection checking, which should work for our use-case
 * We could implement more low-level drawing
+* With version 0.16, t
 
 - - - 
 
+# Decision to do nothing
+
+* Will disable intersection handling
+* Will not do any further optimisation to drawing because 15% seems like a reasonable CPU use for now
