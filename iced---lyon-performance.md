@@ -17,3 +17,13 @@ tessellate              time:   [141.95 ms 144.58 ms 147.61 ms]
                         change: [-10.551% -8.8967% -6.9494%] (p = 0.00 < 0.05)
                         Performance has improved.
 ```
+
+- - -
+
+Improving performance:
+
+* Around 2x improvement from disabling intersection checking, which should work for our use-case
+* We could implement more low-level drawing
+
+- - - 
+
