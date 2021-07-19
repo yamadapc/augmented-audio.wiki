@@ -49,3 +49,7 @@ Improving performance:
 
 * Will disable intersection handling
 * Will not do any further optimisation to drawing because 15% seems like a reasonable CPU use for now
+
+
+# Further ideas
+* Caching the `FillTessellator` object between frames. On synthetic testing this yields around 5% improvement; I see on sampling the app there're a lot of allocations going inside of fill
