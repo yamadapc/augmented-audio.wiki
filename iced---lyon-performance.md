@@ -49,6 +49,7 @@ Improving performance:
 
 * Will disable intersection handling
 * Will not do any further optimisation to drawing because 15% seems like a reasonable CPU use for now
+* I can just reduce the nº of points for this application
 
 
 # Further ideas
